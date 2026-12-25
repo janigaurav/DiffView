@@ -143,4 +143,4 @@ Licensed under the **MIT License** (see [`LICENSE`](./LICENSE) and [`package.jso
 
 > **Note:** The root `LICENSE` file currently uses `Copyright (c) 2026 [COPYRIGHT HOLDER]` as a placeholder pending confirmation by the repository owner prior to formal release.
 
-Built by **bitwisebro** ([Portfolio & Contact](https://janigaurav.github.io/)).
+Built by **janigaurav** ([Portfolio & Contact](https://janigaurav.github.io/)).
