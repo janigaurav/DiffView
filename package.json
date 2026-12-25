@@ -14,16 +14,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bitwisebro/DiffView.git"
+    "url": "git+https://github.com/janigaurav/DiffView.git"
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/bitwisebro/DiffView/issues"
+    "url": "https://github.com/janigaurav/DiffView/issues"
   },
-  "homepage": "https://github.com/bitwisebro/DiffView#readme",
+  "homepage": "https://github.com/janigaurav/DiffView#readme",
   "devDependencies": {
     "playwright": "^1.65.1"
   }

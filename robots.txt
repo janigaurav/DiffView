@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bitwisebro.github.io/DiffView/sitemap.xml
+Sitemap: https://janigaurav.github.io/DiffView/sitemap.xml
